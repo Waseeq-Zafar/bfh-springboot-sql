@@ -1,0 +1,29 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:bfh;DB_CLOSE_DELAY=-1;MODE=MYSQL
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  jpa:
+    hibernate:
+      ddl-auto: none   # ? Don?t auto-create, rely on schema.sql
+    show-sql: true     # (optional) to log SQL queries
+
+  sql:
+    init:
+      mode: always     # ? ensures schema.sql + data.sql are run
+      continue-on-error: true  # (optional) avoids crash if insert fails
+
+  h2:
+    console:
+      enabled: true
+      path: /h2
+
+app:
+  name: "Waseeq"
+  regNo: "22BCE1132"
+  email: "mohdwaseeq.zafar2022@vitstudent.ac.in"
+  baseUrl: "https://bfhldevapigw.healthrx.co.in"
+  generatePath: "/hiring/generateWebhook/JAVA"
+  defaultAuthPrefix: ""
