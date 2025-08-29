@@ -21,9 +21,9 @@ spring:
       path: /h2
 
 app:
-  name: "Waseeq"
-  regNo: "22BCE1132"
-  email: "mohdwaseeq.zafar2022@vitstudent.ac.in"
+  name: "jhon"
+  regNo: "22XYZ3213"
+  email: "john.doe@hvd.ac.in"
   baseUrl: "https://bfhldevapigw.healthrx.co.in"
   generatePath: "/hiring/generateWebhook/JAVA"
   defaultAuthPrefix: ""
